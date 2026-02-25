@@ -61,3 +61,7 @@ htmlcov/
 # -----------------------------
 dist/
 build/
+
+[submodule "backend"]
+    path = backend
+    url = https://github.com/<owner>/<backend-repo>.git
