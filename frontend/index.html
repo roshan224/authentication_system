@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auth System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="authSection" class="card">
+        <h2 id="formTitle">Login</h2>
+
+        <div id="nameField" class="hidden">
+            <input type="text" id="name" placeholder="Name">
+        </div>
+
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="handleAuth()" id="authBtn">Login</button>
+
+        <p class="switch" onclick="toggleForm()">
+            Don't have an account? Register
+        </p>
+
+        <p id="message"></p>
+    </div>
+
+    <div id="dashboardSection" class="card hidden">
+        <h2>Dashboard</h2>
+        <p>Welcome, <span id="userName"></span></p>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
